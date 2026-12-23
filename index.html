@@ -104,22 +104,38 @@ max-width:420px;justify-self:end;width:100%
 font-size:11px;color:#bdc9d8;
 letter-spacing:.16em;font-weight:800
 }
-.commission{
-font-size:58px;font-weight:900;
-color:var(--gold);margin:10px 0 0;
-letter-spacing:-.05em
+
+/* NEW EARNING POTENTIAL CARD */
+.earning-potential{
+display:grid;
+gap:12px;
+margin-top:18px
 }
-.hero-card small{color:#d4deea}
-.split{
-display:grid;grid-template-columns:1fr 1fr;
-gap:12px;margin-top:24px
+.potential-row{
+background:#ffffff0d;
+border:1px solid #ffffff18;
+border-radius:14px;
+padding:13px 15px
 }
-.split div{
-background:#ffffff0d;border:1px solid #ffffff18;
-border-radius:14px;padding:14px
+.potential-row span{
+display:block;
+font-size:12px;
+color:#c3d0df;
+line-height:1.5
 }
-.split b{display:block;color:white;font-size:20px}
-.split span{font-size:11px;color:#b8c5d5}
+.potential-row strong{
+display:block;
+font-size:clamp(25px,4vw,34px);
+color:var(--gold);
+font-weight:900;
+margin-top:3px
+}
+.potential-note{
+font-size:11px;
+line-height:1.6;
+color:#bdc9d8;
+margin:15px 0 0
+}
 
 main{
 max-width:1180px;margin:auto;
@@ -157,6 +173,74 @@ justify-content:space-between;gap:20px
 .earnings p{margin:0;color:#c7d3e1;line-height:1.6}
 .earnings strong{
 font-size:32px;color:var(--gold);white-space:nowrap
+}
+
+/* NEW WHAT YOU ARE SELLING SECTION */
+.services-section{
+margin:30px 0;
+background:#fff;
+border:1px solid var(--line);
+border-radius:22px;
+padding:26px;
+box-shadow:0 8px 24px #10284a08
+}
+.services-intro{
+color:var(--muted);
+line-height:1.7;
+margin:0 0 22px
+}
+.service-category{
+margin-top:22px
+}
+.service-category h3{
+color:var(--navy);
+font-size:17px;
+margin:0 0 12px;
+padding-bottom:10px;
+border-bottom:1px solid var(--line)
+}
+.service-list{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:9px 22px;
+padding:0;
+margin:0;
+list-style:none;
+counter-reset:service
+}
+.service-list li{
+position:relative;
+padding:10px 10px 10px 34px;
+background:#f7f9fc;
+border:1px solid #edf0f5;
+border-radius:10px;
+font-size:13px;
+line-height:1.5;
+color:#40516a;
+counter-increment:service
+}
+.service-list li:before{
+content:counter(service);
+position:absolute;
+left:10px;top:10px;
+font-weight:900;
+font-size:11px;
+color:#9a701f;
+background:#fff0cc;
+width:18px;height:18px;
+border-radius:6px;
+display:grid;
+place-items:center
+}
+.services-note{
+margin:22px 0 0;
+padding:13px 15px;
+border-radius:12px;
+background:#fff8e9;
+border:1px solid #f0dfb9;
+color:#76591f;
+font-size:12px;
+line-height:1.6
 }
 
 .panel{
@@ -294,6 +378,7 @@ body.page-open{overflow:hidden}
 
 body.page-open header,
 body.page-open main #how,
+body.page-open main #services,
 body.page-open footer{
 display:none!important
 }
@@ -328,7 +413,6 @@ main{padding:26px 14px 50px}
 .hero{padding:34px 16px 55px}
 .hero h1{font-size:43px}
 .hero-card{padding:21px}
-.commission{font-size:48px}
 .panel{padding:17px}
 .formgrid{grid-template-columns:1fr}
 .field.full{grid-column:auto}
@@ -340,6 +424,8 @@ main{padding:26px 14px 50px}
 .home-actions{grid-template-columns:1fr}
 .home-actions button{width:100%}
 body.page-open main .app-section.active-page{padding:18px 14px}
+.services-section{padding:19px 14px}
+.service-list{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -366,15 +452,35 @@ body.page-open main .app-section.active-page{padding:18px 14px}
 </div>
 </div>
 
+<!-- UPDATED EARNING POTENTIAL CARD -->
 <div class="hero-card">
-<div class="label">YOUR COMMISSION PER CONFIRMED BOOKING</div>
-<div class="commission">₦3,000</div>
-<small>Earned after the customer's ₦6,000 payment is verified and the booking is confirmed.</small>
-<div class="split">
-<div><b>₦6,000</b><span>CUSTOMER PAYS</span></div>
-<div><b>₦3,000</b><span>KULZZY RADIO SHARE*</span></div>
+<div class="label">YOUR EARNING POTENTIAL</div>
+
+<div class="earning-potential">
+<div class="potential-row">
+<span>1 celebrant daily × 30 days</span>
+<strong>₦90,000</strong>
+<span>MONTHLY POTENTIAL</span>
 </div>
-<p style="font-size:11px;color:#aebdce;margin-top:13px">*Before operating expenses.</p>
+
+<div class="potential-row">
+<span>3 celebrants daily × 30 days</span>
+<strong>₦270,000</strong>
+<span>MONTHLY POTENTIAL</span>
+</div>
+
+<div class="potential-row">
+<span>5 celebrants daily × 30 days</span>
+<strong>₦450,000</strong>
+<span>MONTHLY POTENTIAL</span>
+</div>
+</div>
+
+<p class="potential-note">
+Your activeness determines what you make. These figures are potential earnings, not guaranteed income. If you are consistent, Kulzzy Radio may add bonuses to your payment.
+<br><br>
+Each confirmed booking earns you ₦3,000 commission.
+</p>
 </div>
 </div>
 </header>
@@ -397,6 +503,144 @@ body.page-open main .app-section.active-page{padding:18px 14px}
 <p>No commission for an unpaid, rejected or unverified booking. Withdrawals are reviewed by the Kulzzy Radio team.</p>
 </div>
 <strong>50% commission</strong>
+</div>
+</section>
+
+<!-- NEW WHAT YOU ARE SELLING SECTION -->
+<section id="services" class="services-section">
+<h2 class="section-title">WHAT YOU ARE SELLING</h2>
+<p class="services-intro">
+Kulzzy Radio Daily Phone Interviews offer people, businesses, artists, entertainers and organisations an opportunity to share special moments, stories, announcements and achievements through a radio interview experience. Here are 100 interview experiences you can promote.
+</p>
+
+<div class="service-category">
+<h3>CELEBRATIONS AND PERSONAL MILESTONES</h3>
+<ol class="service-list">
+<li>Birthday celebration interview</li>
+<li>Surprise birthday interview</li>
+<li>Birthday appreciation interview</li>
+<li>Wedding anniversary interview</li>
+<li>Graduation celebration interview</li>
+<li>Promotion at work interview</li>
+<li>Retirement celebration interview</li>
+<li>New job celebration interview</li>
+<li>Personal achievement interview</li>
+<li>Thanksgiving and gratitude interview</li>
+<li>New baby celebration interview</li>
+<li>Housewarming celebration interview</li>
+<li>Wedding celebration interview</li>
+<li>Engagement announcement interview</li>
+<li>Personal success story interview</li>
+</ol>
+</div>
+
+<div class="service-category">
+<h3>LOVE, ROMANCE AND RELATIONSHIPS</h3>
+<ol class="service-list" start="16">
+<li>Love confession interview</li>
+<li>Marriage proposal interview</li>
+<li>Secret admiration interview</li>
+<li>Romantic surprise call</li>
+<li>Relationship anniversary interview</li>
+<li>Wedding proposal surprise interview</li>
+<li>Apology and reconciliation interview</li>
+<li>Valentine's Day love message interview</li>
+<li>Long-distance relationship appreciation interview</li>
+<li>First-love appreciation interview</li>
+<li>Spouse appreciation interview</li>
+<li>Partner appreciation interview</li>
+<li>Wedding anniversary surprise interview</li>
+<li>Relationship milestone interview</li>
+<li>Special romantic dedication interview</li>
+</ol>
+</div>
+
+<div class="service-category">
+<h3>FAMILY, FRIENDSHIP AND APPRECIATION</h3>
+<ol class="service-list" start="31">
+<li>Family appreciation interview</li>
+<li>Mother appreciation interview</li>
+<li>Father appreciation interview</li>
+<li>Parents appreciation interview</li>
+<li>Children appreciation interview</li>
+<li>Sibling appreciation interview</li>
+<li>Best friend appreciation interview</li>
+<li>Friendship anniversary interview</li>
+<li>Family reunion interview</li>
+<li>Thank-you interview for a loved one</li>
+<li>Mentor appreciation interview</li>
+<li>Teacher appreciation interview</li>
+<li>Colleague appreciation interview</li>
+<li>Surprise appreciation call</li>
+<li>Family birthday tribute interview</li>
+</ol>
+</div>
+
+<div class="service-category">
+<h3>MUSIC, ARTISTS AND ENTERTAINMENT</h3>
+<ol class="service-list" start="46">
+<li>New music single release interview</li>
+<li>New album launch interview</li>
+<li>EP release interview</li>
+<li>Music video premiere interview</li>
+<li>Upcoming musician interview</li>
+<li>Established artist interview</li>
+<li>Music career journey interview</li>
+<li>New artist introduction interview</li>
+<li>Music collaboration announcement interview</li>
+<li>Upcoming concert promotion interview</li>
+<li>Concert and live show announcement interview</li>
+<li>Music tour announcement interview</li>
+<li>Record label introduction interview</li>
+<li>Music producer interview</li>
+<li>Songwriter interview</li>
+<li>Gospel music release interview</li>
+<li>Afrobeats music release interview</li>
+<li>Hip-hop artist interview</li>
+<li>DJ profile and music interview</li>
+<li>Music award or nomination interview</li>
+</ol>
+</div>
+
+<div class="service-category">
+<h3>MOVIES, FILM AND ACTING</h3>
+<ol class="service-list" start="66">
+<li>New movie release interview</li>
+<li>Movie premiere interview</li>
+<li>Movie trailer release interview</li>
+<li>Actor or actress interview</li>
+<li>Movie director interview</li>
+<li>Film producer interview</li>
+<li>Movie cast interview</li>
+<li>Behind-the-scenes movie interview</li>
+<li>Upcoming movie announcement interview</li>
+<li>Movie soundtrack release interview</li>
+<li>Short film release interview</li>
+<li>Documentary release interview</li>
+<li>Film festival participation interview</li>
+<li>New filmmaker introduction interview</li>
+<li>Movie award or nomination interview</li>
+</ol>
+</div>
+
+<div class="service-category">
+<h3>BUSINESS, BRANDS AND PRODUCTS</h3>
+<ol class="service-list" start="81">
+<li>New business launch interview</li>
+<li>New product launch interview</li>
+<li>Business owner profile interview</li>
+<li>Brand awareness interview</li>
+<li>Company anniversary interview</li>
+<li>New shop or branch opening interview</li>
+<li>Business success story interview</li>
+<li>Entrepreneur journey interview</li>
+<li>New service announcement interview</li>
+<li>Business event promotion interview</li>
+</ol>
+</div>
+
+<div class="services-note">
+These are interview experiences that partners can promote. A booking is subject to the applicable price, payment verification and confirmation by Kulzzy Radio. Each confirmed affiliate referral earns ₦3,000.
 </div>
 </section>
 
