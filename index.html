@@ -354,6 +354,22 @@ gap:12px;margin-top:26px;max-width:620px
 }
 .home-actions button{min-height:54px;font-size:13px}
 
+/* ADMIN BUTTON AT THE BOTTOM OF THE HOMEPAGE */
+.bottom-admin-button{
+max-width:1180px;
+margin:0 auto 25px;
+padding:0 22px;
+text-align:center
+}
+.bottom-admin-button button{
+width:100%;
+max-width:400px;
+padding:16px
+}
+body.page-open .bottom-admin-button{
+display:none
+}
+
 /* FULL-SCREEN PAGE NAVIGATION */
 .app-section{display:none}
 
@@ -414,7 +430,7 @@ main{padding:26px 14px 50px}
 .home-actions button{width:100%}
 body.page-open main .app-section.active-page{padding:18px 14px}
 .services-section{padding:19px 14px}
-.service-list{grid-template-columns:1fr}
+.bottom-admin-button{padding:0 14px}
 }
 </style>
 </head>
@@ -437,7 +453,6 @@ body.page-open main .app-section.active-page{padding:18px 14px}
 <button class="btn primary" type="button" data-open-page="join">BECOME A PARTNER</button>
 <button class="btn secondary" type="button" data-open-page="book">BOOK AN INTERVIEW</button>
 <button class="btn secondary" type="button" data-open-page="account">PARTNER LOGIN</button>
-<button class="btn secondary" type="button" data-open-page="admin">KULZZY OFFICIAL ADMIN</button>
 <button class="btn secondary" type="button" data-open-page="services">WHAT YOU WILL BE SELLING</button>
 </div>
 </div>
@@ -758,6 +773,7 @@ These are the services and experiences you can promote as an affiliate partner. 
 <div id="withdrawTable" class="tablewrap"></div>
 </div>
 </section>
+
 <!-- BOOKING -->
 <section id="book" class="panel app-section">
 <h2>Book a Kulzzy Radio phone interview</h2>
@@ -831,6 +847,13 @@ These are the services and experiences you can promote as an affiliate partner. 
 </section>
 
 </main>
+
+<!-- KULZZY OFFICIAL ADMIN BUTTON: BOTTOM OF HOMEPAGE -->
+<div class="bottom-admin-button">
+<button class="btn darkbtn" type="button" data-open-page="admin">
+KULZZY OFFICIAL ADMIN
+</button>
+</div>
 
 <footer>
 <b>KULZZY RADIO NETWORK</b><br>
