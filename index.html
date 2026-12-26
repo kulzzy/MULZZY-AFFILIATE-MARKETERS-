@@ -105,7 +105,6 @@ font-size:11px;color:#bdc9d8;
 letter-spacing:.16em;font-weight:800
 }
 
-/* NEW EARNING POTENTIAL CARD */
 .earning-potential{
 display:grid;
 gap:12px;
@@ -175,72 +174,63 @@ justify-content:space-between;gap:20px
 font-size:32px;color:var(--gold);white-space:nowrap
 }
 
-/* NEW WHAT YOU ARE SELLING SECTION */
+/* STANDALONE SERVICES PAGE */
+
 .services-section{
-margin:30px 0;
+margin:0;
 background:#fff;
 border:1px solid var(--line);
-border-radius:22px;
+border-radius:20px;
 padding:26px;
 box-shadow:0 8px 24px #10284a08
+}
+.services-title{
+font-size:clamp(30px,5vw,43px);
+font-weight:950;
+letter-spacing:-.04em;
+line-height:1.1;
+color:var(--navy);
+margin:0 0 14px
 }
 .services-intro{
 color:var(--muted);
 line-height:1.7;
-margin:0 0 22px
+margin:0 0 25px
 }
-.service-category{
-margin-top:22px
-}
+.service-category{margin-top:27px}
 .service-category h3{
 color:var(--navy);
 font-size:17px;
-margin:0 0 12px;
-padding-bottom:10px;
-border-bottom:1px solid var(--line)
+margin:0 0 13px;
+padding-bottom:11px;
+border-bottom:2px solid #f0e4c9
 }
 .service-list{
 display:grid;
 grid-template-columns:repeat(2,minmax(0,1fr));
-gap:9px 22px;
-padding:0;
+gap:9px 14px;
+padding-left:27px;
 margin:0;
-list-style:none;
-counter-reset:service
+list-style:decimal
 }
 .service-list li{
-position:relative;
-padding:10px 10px 10px 34px;
+padding:11px 12px;
 background:#f7f9fc;
 border:1px solid #edf0f5;
 border-radius:10px;
 font-size:13px;
 line-height:1.5;
-color:#40516a;
-counter-increment:service
-}
-.service-list li:before{
-content:counter(service);
-position:absolute;
-left:10px;top:10px;
-font-weight:900;
-font-size:11px;
-color:#9a701f;
-background:#fff0cc;
-width:18px;height:18px;
-border-radius:6px;
-display:grid;
-place-items:center
+color:#40516a
 }
 .services-note{
-margin:22px 0 0;
-padding:13px 15px;
+margin:25px 0 0;
+padding:15px;
 border-radius:12px;
 background:#fff8e9;
 border:1px solid #f0dfb9;
 color:#76591f;
 font-size:12px;
-line-height:1.6
+line-height:1.7
 }
 
 .panel{
@@ -378,7 +368,6 @@ body.page-open{overflow:hidden}
 
 body.page-open header,
 body.page-open main #how,
-body.page-open main #services,
 body.page-open footer{
 display:none!important
 }
@@ -449,10 +438,10 @@ body.page-open main .app-section.active-page{padding:18px 14px}
 <button class="btn secondary" type="button" data-open-page="book">BOOK AN INTERVIEW</button>
 <button class="btn secondary" type="button" data-open-page="account">PARTNER LOGIN</button>
 <button class="btn secondary" type="button" data-open-page="admin">KULZZY OFFICIAL ADMIN</button>
+<button class="btn secondary" type="button" data-open-page="services">WHAT YOU WILL BE SELLING</button>
 </div>
 </div>
 
-<!-- UPDATED EARNING POTENTIAL CARD -->
 <div class="hero-card">
 <div class="label">YOUR EARNING POTENTIAL</div>
 
@@ -462,13 +451,11 @@ body.page-open main .app-section.active-page{padding:18px 14px}
 <strong>₦90,000</strong>
 <span>MONTHLY POTENTIAL</span>
 </div>
-
 <div class="potential-row">
 <span>3 celebrants daily × 30 days</span>
 <strong>₦270,000</strong>
 <span>MONTHLY POTENTIAL</span>
 </div>
-
 <div class="potential-row">
 <span>5 celebrants daily × 30 days</span>
 <strong>₦450,000</strong>
@@ -506,142 +493,179 @@ Each confirmed booking earns you ₦3,000 commission.
 </div>
 </section>
 
-<!-- NEW WHAT YOU ARE SELLING SECTION -->
-<section id="services" class="services-section">
-<h2 class="section-title">WHAT YOU ARE SELLING</h2>
+<!-- STANDALONE WHAT YOU WILL BE SELLING PAGE -->
+<section id="services" class="panel app-section services-section">
+
+<h1 class="services-title">WHAT YOU WILL BE SELLING</h1>
+
 <p class="services-intro">
-Kulzzy Radio Daily Phone Interviews offer people, businesses, artists, entertainers and organisations an opportunity to share special moments, stories, announcements and achievements through a radio interview experience. Here are 100 interview experiences you can promote.
+Kulzzy Radio offers special radio celebration announcements, interviews, publicity and audiovisual experiences for individuals, families, businesses, artists, entertainers and organisations. These are the 100 different services you can promote as a Kulzzy Global Affiliate Partner.
 </p>
 
 <div class="service-category">
-<h3>CELEBRATIONS AND PERSONAL MILESTONES</h3>
+<h3>1. BIRTHDAYS AND PERSONAL CELEBRATIONS</h3>
 <ol class="service-list">
-<li>Birthday celebration interview</li>
-<li>Surprise birthday interview</li>
-<li>Birthday appreciation interview</li>
-<li>Wedding anniversary interview</li>
-<li>Graduation celebration interview</li>
-<li>Promotion at work interview</li>
-<li>Retirement celebration interview</li>
-<li>New job celebration interview</li>
-<li>Personal achievement interview</li>
-<li>Thanksgiving and gratitude interview</li>
-<li>New baby celebration interview</li>
-<li>Housewarming celebration interview</li>
-<li>Wedding celebration interview</li>
-<li>Engagement announcement interview</li>
-<li>Personal success story interview</li>
+<li>Special Radio Birthday Celebration Announcement with Audiovisual.</li>
+<li>Special Radio Surprise Birthday Announcement with Audiovisual.</li>
+<li>Special Radio Birthday Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Milestone Birthday Announcement with Audiovisual.</li>
+<li>Special Radio Belated Birthday Celebration Announcement with Audiovisual.</li>
+<li>Special Radio Wedding Anniversary Announcement with Audiovisual.</li>
+<li>Special Radio Graduation Celebration Announcement with Audiovisual.</li>
+<li>Special Radio Retirement Celebration Announcement with Audiovisual.</li>
+<li>Special Radio Promotion at Work Announcement with Audiovisual.</li>
+<li>Special Radio New Job Celebration Announcement with Audiovisual.</li>
 </ol>
 </div>
 
 <div class="service-category">
-<h3>LOVE, ROMANCE AND RELATIONSHIPS</h3>
-<ol class="service-list" start="16">
-<li>Love confession interview</li>
-<li>Marriage proposal interview</li>
-<li>Secret admiration interview</li>
-<li>Romantic surprise call</li>
-<li>Relationship anniversary interview</li>
-<li>Wedding proposal surprise interview</li>
-<li>Apology and reconciliation interview</li>
-<li>Valentine's Day love message interview</li>
-<li>Long-distance relationship appreciation interview</li>
-<li>First-love appreciation interview</li>
-<li>Spouse appreciation interview</li>
-<li>Partner appreciation interview</li>
-<li>Wedding anniversary surprise interview</li>
-<li>Relationship milestone interview</li>
-<li>Special romantic dedication interview</li>
+<h3>2. WEDDINGS AND RELATIONSHIPS</h3>
+<ol class="service-list">
+<li>Special Radio Wedding Announcement with Audiovisual.</li>
+<li>Special Radio Engagement Announcement with Audiovisual.</li>
+<li>Special Radio Marriage Proposal Announcement with Audiovisual.</li>
+<li>Special Radio Bridal Shower Announcement with Audiovisual.</li>
+<li>Special Radio Wedding Anniversary Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Silver Wedding Anniversary Announcement with Audiovisual.</li>
+<li>Special Radio Golden Wedding Anniversary Announcement with Audiovisual.</li>
+<li>Special Radio Romantic Love Confession Announcement with Audiovisual.</li>
+<li>Special Radio Valentine's Day Celebration Announcement with Audiovisual.</li>
+<li>Special Radio Relationship Milestone Announcement with Audiovisual.</li>
 </ol>
 </div>
 
 <div class="service-category">
-<h3>FAMILY, FRIENDSHIP AND APPRECIATION</h3>
-<ol class="service-list" start="31">
-<li>Family appreciation interview</li>
-<li>Mother appreciation interview</li>
-<li>Father appreciation interview</li>
-<li>Parents appreciation interview</li>
-<li>Children appreciation interview</li>
-<li>Sibling appreciation interview</li>
-<li>Best friend appreciation interview</li>
-<li>Friendship anniversary interview</li>
-<li>Family reunion interview</li>
-<li>Thank-you interview for a loved one</li>
-<li>Mentor appreciation interview</li>
-<li>Teacher appreciation interview</li>
-<li>Colleague appreciation interview</li>
-<li>Surprise appreciation call</li>
-<li>Family birthday tribute interview</li>
+<h3>3. FAMILY AND APPRECIATION</h3>
+<ol class="service-list">
+<li>Special Radio Mother Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Father Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Parents Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Children's Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Sibling Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Family Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Best Friend Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Mentor Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Teacher Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Special Thank You Announcement with Audiovisual.</li>
 </ol>
 </div>
 
 <div class="service-category">
-<h3>MUSIC, ARTISTS AND ENTERTAINMENT</h3>
-<ol class="service-list" start="46">
-<li>New music single release interview</li>
-<li>New album launch interview</li>
-<li>EP release interview</li>
-<li>Music video premiere interview</li>
-<li>Upcoming musician interview</li>
-<li>Established artist interview</li>
-<li>Music career journey interview</li>
-<li>New artist introduction interview</li>
-<li>Music collaboration announcement interview</li>
-<li>Upcoming concert promotion interview</li>
-<li>Concert and live show announcement interview</li>
-<li>Music tour announcement interview</li>
-<li>Record label introduction interview</li>
-<li>Music producer interview</li>
-<li>Songwriter interview</li>
-<li>Gospel music release interview</li>
-<li>Afrobeats music release interview</li>
-<li>Hip-hop artist interview</li>
-<li>DJ profile and music interview</li>
-<li>Music award or nomination interview</li>
+<h3>4. ACHIEVEMENTS AND SUCCESS</h3>
+<ol class="service-list">
+<li>Special Radio Personal Achievement Announcement with Audiovisual.</li>
+<li>Special Radio Business Success Celebration Announcement with Audiovisual.</li>
+<li>Special Radio Academic Excellence Announcement with Audiovisual.</li>
+<li>Special Radio Professional Achievement Announcement with Audiovisual.</li>
+<li>Special Radio Award Recognition Announcement with Audiovisual.</li>
+<li>Special Radio Scholarship Achievement Announcement with Audiovisual.</li>
+<li>Special Radio Career Milestone Announcement with Audiovisual.</li>
+<li>Special Radio Entrepreneur Achievement Announcement with Audiovisual.</li>
+<li>Special Radio International Achievement Announcement with Audiovisual.</li>
+<li>Special Radio Personal Breakthrough Announcement with Audiovisual.</li>
 </ol>
 </div>
 
 <div class="service-category">
-<h3>MOVIES, FILM AND ACTING</h3>
-<ol class="service-list" start="66">
-<li>New movie release interview</li>
-<li>Movie premiere interview</li>
-<li>Movie trailer release interview</li>
-<li>Actor or actress interview</li>
-<li>Movie director interview</li>
-<li>Film producer interview</li>
-<li>Movie cast interview</li>
-<li>Behind-the-scenes movie interview</li>
-<li>Upcoming movie announcement interview</li>
-<li>Movie soundtrack release interview</li>
-<li>Short film release interview</li>
-<li>Documentary release interview</li>
-<li>Film festival participation interview</li>
-<li>New filmmaker introduction interview</li>
-<li>Movie award or nomination interview</li>
+<h3>5. MUSIC AND ENTERTAINMENT</h3>
+<ol class="service-list">
+<li>Special Radio New Music Release Announcement with Audiovisual.</li>
+<li>Special Radio Album Launch Announcement with Audiovisual.</li>
+<li>Special Radio EP Release Announcement with Audiovisual.</li>
+<li>Special Radio Music Video Premiere Announcement with Audiovisual.</li>
+<li>Special Radio Upcoming Artist Introduction Announcement with Audiovisual.</li>
+<li>Special Radio Gospel Music Release Announcement with Audiovisual.</li>
+<li>Special Radio Concert Promotion Announcement with Audiovisual.</li>
+<li>Special Radio Music Tour Announcement with Audiovisual.</li>
+<li>Special Radio Music Award Nomination Announcement with Audiovisual.</li>
+<li>Special Radio DJ and Music Producer Recognition Announcement with Audiovisual.</li>
 </ol>
 </div>
 
 <div class="service-category">
-<h3>BUSINESS, BRANDS AND PRODUCTS</h3>
-<ol class="service-list" start="81">
-<li>New business launch interview</li>
-<li>New product launch interview</li>
-<li>Business owner profile interview</li>
-<li>Brand awareness interview</li>
-<li>Company anniversary interview</li>
-<li>New shop or branch opening interview</li>
-<li>Business success story interview</li>
-<li>Entrepreneur journey interview</li>
-<li>New service announcement interview</li>
-<li>Business event promotion interview</li>
+<h3>6. MOVIES AND FILM INDUSTRY</h3>
+<ol class="service-list">
+<li>Special Radio New Movie Release Announcement with Audiovisual.</li>
+<li>Special Radio Movie Premiere Announcement with Audiovisual.</li>
+<li>Special Radio Movie Trailer Release Announcement with Audiovisual.</li>
+<li>Special Radio Actor Recognition Announcement with Audiovisual.</li>
+<li>Special Radio Actress Recognition Announcement with Audiovisual.</li>
+<li>Special Radio Movie Director Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Film Producer Recognition Announcement with Audiovisual.</li>
+<li>Special Radio Movie Cast Introduction Announcement with Audiovisual.</li>
+<li>Special Radio Documentary Release Announcement with Audiovisual.</li>
+<li>Special Radio Filmmaker Achievement Announcement with Audiovisual.</li>
+</ol>
+</div>
+
+<div class="service-category">
+<h3>7. BUSINESS AND ENTREPRENEURSHIP</h3>
+<ol class="service-list">
+<li>Special Radio New Business Launch Announcement with Audiovisual.</li>
+<li>Special Radio New Product Launch Announcement with Audiovisual.</li>
+<li>Special Radio Business Owner Introduction Announcement with Audiovisual.</li>
+<li>Special Radio Brand Awareness Announcement with Audiovisual.</li>
+<li>Special Radio Company Anniversary Announcement with Audiovisual.</li>
+<li>Special Radio New Business Branch Opening Announcement with Audiovisual.</li>
+<li>Special Radio Entrepreneur Story Announcement with Audiovisual.</li>
+<li>Special Radio Business Expansion Announcement with Audiovisual.</li>
+<li>Special Radio New Service Introduction Announcement with Audiovisual.</li>
+<li>Special Radio Business Event Promotion Announcement with Audiovisual.</li>
+</ol>
+</div>
+
+<div class="service-category">
+<h3>8. ORGANISATIONS AND PROFESSIONALS</h3>
+<ol class="service-list">
+<li>Special Radio Organisation Introduction Announcement with Audiovisual.</li>
+<li>Special Radio NGO Awareness Announcement with Audiovisual.</li>
+<li>Special Radio Foundation Anniversary Announcement with Audiovisual.</li>
+<li>Special Radio Community Project Announcement with Audiovisual.</li>
+<li>Special Radio Professional Profile Announcement with Audiovisual.</li>
+<li>Special Radio Leadership Recognition Announcement with Audiovisual.</li>
+<li>Special Radio Staff Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Corporate Achievement Announcement with Audiovisual.</li>
+<li>Special Radio Conference Promotion Announcement with Audiovisual.</li>
+<li>Special Radio Seminar and Workshop Announcement with Audiovisual.</li>
+</ol>
+</div>
+
+<div class="service-category">
+<h3>9. SPECIAL OCCASIONS AND ANNOUNCEMENTS</h3>
+<ol class="service-list">
+<li>Special Radio New Baby Celebration Announcement with Audiovisual.</li>
+<li>Special Radio Housewarming Celebration Announcement with Audiovisual.</li>
+<li>Special Radio Naming Ceremony Announcement with Audiovisual.</li>
+<li>Special Radio Baby Shower Celebration Announcement with Audiovisual.</li>
+<li>Special Radio Reunion Celebration Announcement with Audiovisual.</li>
+<li>Special Radio Thanksgiving Celebration Announcement with Audiovisual.</li>
+<li>Special Radio Festive Season Celebration Announcement with Audiovisual.</li>
+<li>Special Radio Independence Day Celebration Announcement with Audiovisual.</li>
+<li>Special Radio Religious Celebration Announcement with Audiovisual.</li>
+<li>Special Radio Farewell Celebration Announcement with Audiovisual.</li>
+</ol>
+</div>
+
+<div class="service-category">
+<h3>10. PERSONALITY AND SPECIAL RECOGNITION</h3>
+<ol class="service-list">
+<li>Special Radio Community Hero Recognition Announcement with Audiovisual.</li>
+<li>Special Radio Humanitarian Achievement Announcement with Audiovisual.</li>
+<li>Special Radio Inspirational Personality Recognition Announcement with Audiovisual.</li>
+<li>Special Radio Volunteer Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Celebrity Recognition Announcement with Audiovisual.</li>
+<li>Special Radio Influencer Profile Announcement with Audiovisual.</li>
+<li>Special Radio Author Book Launch Announcement with Audiovisual.</li>
+<li>Special Radio Public Figure Appreciation Announcement with Audiovisual.</li>
+<li>Special Radio Personal Brand Introduction Announcement with Audiovisual.</li>
+<li>Special Radio Legacy and Lifetime Achievement Announcement with Audiovisual.</li>
 </ol>
 </div>
 
 <div class="services-note">
-These are interview experiences that partners can promote. A booking is subject to the applicable price, payment verification and confirmation by Kulzzy Radio. Each confirmed affiliate referral earns ₦3,000.
+These are the services and experiences you can promote as an affiliate partner. All bookings remain subject to the applicable price, payment verification and confirmation by Kulzzy Radio. Each confirmed affiliate referral earns ₦3,000 commission.
 </div>
+
 </section>
 
 <!-- PARTNER REGISTRATION -->
@@ -734,7 +758,6 @@ These are interview experiences that partners can promote. A booking is subject 
 <div id="withdrawTable" class="tablewrap"></div>
 </div>
 </section>
-
 <!-- BOOKING -->
 <section id="book" class="panel app-section">
 <h2>Book a Kulzzy Radio phone interview</h2>
@@ -834,7 +857,7 @@ const referral = (params.get("ref") || "").trim().toUpperCase();
 /* FULL-SCREEN PAGE NAVIGATION */
 
 function openPage(pageId) {
-const validPages = ["join","book","account","admin"];
+const validPages = ["join","book","account","admin","services"];
 if (!validPages.includes(pageId)) return;
 
 document.querySelectorAll(".app-section").forEach(section => {
